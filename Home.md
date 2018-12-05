@@ -1,8 +1,8 @@
 Welcome to the Wendy-Design-1 wiki!
 
-**Balsamiq is paying ?**
+**Balsamiq is free ?**
 
-Yes, but you can download the demo which is free !
+No... but you can download the demo which is free !
 
 **And for Photoshop ?**
 
